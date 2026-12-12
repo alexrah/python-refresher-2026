@@ -17,4 +17,19 @@ fig = px.box(df, y="total_bill")
 fig.show()
 
 ```
+# test options contracts
+```{python}
+import numpy as np
+import plotly.graph_objects as go
 
+strike = 180
+premium_call, premium_put = 6, 5
+prices = np.linspace(150, 210, 100)
+
+payoff = (np.maximum(prices - strike, 0) - premium_call +
+          np.maximum(strike - prices, 0) - premium_put)
+
+fig = go.Figure(go.Scatter(x=prices, y=payoff))
+fig.update_layout(title='Long Straddle P&L', xaxis_title='Stock Price', yaxis_title='P&L')
+fig.show()   
+```
