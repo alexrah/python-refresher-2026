@@ -1,5 +1,5 @@
 [project]
-name = "refresher2026"
+name = "refresher_2026"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -21,8 +21,13 @@ dev = [
     "pandas-stubs>=3.0.0.260204",
     "poethepoet>=0.41.0",
 ]
+
+[build-system]
+requires = ["uv_build>=0.10.9,<0.11.0"]
+build-backend = "uv_build"
+
 [tool.poe.tasks]
-pydantic = "python src/test_pydantic.py"
+pydantic = "python -m refresher_2026.test_pydantic"
 init_jupyter = "uv add ipykernel && python -m ipykernel install --user --name refresher2026"
 install_pytools = "uv add --editable alexrah-pytools"
 

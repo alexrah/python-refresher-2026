@@ -13,7 +13,7 @@ resolution-markers = [
 [manifest]
 members = [
     "alexrah-pytools",
-    "refresher2026",
+    "refresher-2026",
 ]
 
 [[package]]
@@ -988,9 +988,9 @@ wheels = [
 ]
 
 [[package]]
-name = "refresher2026"
+name = "refresher-2026"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "alexrah-pytools" },
     { name = "ipykernel" },

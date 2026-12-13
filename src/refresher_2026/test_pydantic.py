@@ -15,7 +15,7 @@ class User(BaseModel):
 def main():
     user = User(
         name = 'Foo',
-        email = "fixPAX.COM"
+        email = "info@example.com"
     )
     print(user)
 
